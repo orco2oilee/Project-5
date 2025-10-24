@@ -1,0 +1,69 @@
+{
+    "info": [
+        "There are two key-value pairs in this JSON file.",
+        "info holds a series of string describing the data.",
+        "Your project WILL NOT need to do anything with these strings.",
+        "itemdata is what your project will need to read.",
+        "It contains a list, each element of which is a dictionary of information for an item.",
+        "The info within each item is self-explanatory: type, name, weight, value.",
+        "Each item object in your code has these same properties as members, plus a quantity member initialized to zero.",
+        "You may alter the contents of itemdata provided the structure of each item is the same.",
+        "That is, each element of the list must be a dictionary containing a key-value pair for type, name, weight, and value."
+    ],
+    "itemdata": [                               
+        {
+            "type": "weapon",
+            "name": "Pistol",
+            "weight": 2.5,
+            "value": 100
+        },
+        {
+            "type": "weapon",
+            "name": "Pump-Action Shotgun",
+            "weight": 5.0,
+            "value": 250
+        },
+        {
+            "type": "weapon",
+            "name": "Lever-Action Rifle",
+            "weight": 4.0,
+            "value": 300
+        },
+        {
+            "type": "ammo",
+            "name": "9mm Round",
+            "weight": 0.01,
+            "value": 2
+        },
+        {
+            "type": "ammo",
+            "name": "12 Gauge Shell",
+            "weight": 0.05,
+            "value": 7
+        },
+        {
+            "type": "ammo",
+            "name": ".44 Caliber Round",
+            "weight": 0.025,
+            "value": 5
+        },
+        {
+            "type": "consumable",
+            "name": "Stimpak",
+            "weight": 0.0,
+            "value": 75
+        },
+        {
+            "type": "consumable",
+            "name": "RadAway",
+            "weight": 0.0,
+            "value": 50
+        },
+        {
+            "type": "consumable",
+            "name": "Antivenom",
+            "weight": 0.1,
+            "value": 35
+        }
+    ]
+}
